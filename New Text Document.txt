@@ -1,0 +1,51 @@
+1. If a school forget their login details, the super admin should be able to reset their password, etc.
+2. It seems school owners can't add teachers to handle their respective subjects and marks
+3. Among these features, which one should Super Admin should be able to have access to: schools, Academic setup, Teachers, Students, Results, Reports, Attendance, Fee, Dashboard, Payements, School settings?
+
+
+========================
+
+4. Teachers should be the only one to record students score based on their assign subject. Then the class form master will then see all the recorded marks, then generate the report sheet in PDF format, the form master can print for single student or generate for the whole class assigned to the form master. So, the school admin should not record students scores.
+
+5. The school admin should be allowed to allocate teachers students the teacher should be taking. While assigning the students, it should be added based on class instead of individual. That is to say, all students enrolled in a class, let say JSS1, can be assigned to unique Math teacher. Also a teacher can be assigned to a multiple classes not only one.
+
+6. Part of the school section, include Primary and Nursery sections in it, instead of only Junior and Senior secondary sections.
+
+7. Make adding of students in bulks available, instead of adding it individually. So the bulk will be another alternative. That is to say, the school admin can add student individually or in bulk.
+
+8. Make adding of teachers in bulks available, instead of adding it individually. So the bulk will be another alternative. That is to say, the school admin can add teachers individually or in bulk.
+
+9. List out all the features of the system. Suggest how to categorize the features based on the subscription plan.
+
+10. Make a search bar at all necessary sections, in order to save users time, and make the system convenient.
+
+11. Make it a subscription based, add a timestamp counting days the subscription will end and renew for another one.
+
+11. Write a prompt that will check if the system is complete or there is any pending task, etc.
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Teachers should only see enrolled students assigned to him (The enrolled students should be class based), that is to say, while allocating the students, the school admin should just select the class, then all those students in that particular class should be added to the teacher. That is to say, if A Maths teacher is assigned to Pri 1, the teacher should only see that pri 1 students, not all the enrolled students. Also, for the term, the current active term set by the school admin, should be the only one the teacher should see, the teacher should not be allow to select it.
+
+2. Write a prompt that that will rectify and add remove tab in Subject Assigment, instead of only reassign tab. It should not alter/change/modify the existing program, etc.
+
+3. Write a prompt that will rectify the change password functionality, as it seems it is not working perfectly. It does not show if the password being changed by user is successful or not. Also, check for other issues with it and rectify them. It should not alter/change/modify the existing program, etc.
+
+4. Write a prompt that will rectify the subscription functionality. As it is not working perfectly. If the renew button is clicked, it does not work perfectly and if the update/activate button is clicked, it does not update it. It should not alter/change/modify the existing program, etc.
+
+
+
+
+
+
+
